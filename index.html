@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a Computer Science and Engineering student.">
+  <title>Personal Portfolio | Rishabh Tripathi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="logo" href="#home">RT<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#education">Education</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link contact-nav" href="#contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-content">
+        <div class="availability"><span></span> COMPUTER SCIENCE STUDENT · OPEN TO LEARNING</div>
+        <p class="intro">Hello, I'm</p>
+        <h1>Rishabh<br><span>Tripathi.</span></h1>
+        <h2 class="role">Aspiring Software Developer</h2>
+        <p class="hero-text">I enjoy learning how technology works, solving problems and turning ideas into useful digital experiences.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="btn btn-outline" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-social"><span>FIND ME ONLINE</span><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-glow"></div>
+        <div class="portrait-card">
+          <div class="portrait-top"><span>PROFILE / 001</span><span>✳</span></div>
+          <div class="monogram">R<span>T</span></div>
+          <div class="portrait-caption"><strong>Curious mind.</strong><br><span>Consistent progress.</span></div>
+          <div class="portrait-bottom"><span>BUILD</span><span>LEARN</span><span>CREATE</span></div>
+        </div>
+        <div class="floating-tag tag-one">⌘ &nbsp; CSE</div>
+        <div class="floating-tag tag-two">const future = "bright";</div>
+      </div>
+      <div class="hero-scroll">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-label">01 / ABOUT ME</div>
+      <div class="about-layout">
+        <h2>Driven by curiosity.<br><span>Focused on growth.</span></h2>
+        <div class="about-copy">
+          <p class="large-copy">I'm Rishabh Tripathi, a Computer Science and Engineering student at KIET Deemed to be University.</p>
+          <p>I'm building my foundation in programming, web development and problem-solving. I like exploring new tools, collaborating on projects and learning by creating things.</p>
+          <p>My approach is simple: work hard, work smart and stay disciplined. Every project is an opportunity to improve.</p>
+          <a class="inline-link" href="#contact">Let's connect <span>↗</span></a>
+        </div>
+      </div>
+      <div class="principles">
+        <article><span>01</span><h3>Hard work</h3><p>Stay committed and put in consistent effort.</p></article>
+        <article><span>02</span><h3>Smart work</h3><p>Choose thoughtful approaches to solve problems.</p></article>
+        <article><span>03</span><h3>Discipline</h3><p>Keep learning, practising and moving forward.</p></article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-label light-label">02 / WHAT I'M LEARNING</div>
+      <div class="section-heading"><h2>Skills & <span>interests.</span></h2><p>A growing toolkit built through coursework, practice and personal projects.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">&lt;/&gt;</div><h3>Web Development</h3><p>HTML · CSS · JavaScript</p><div class="skill-track"><i style="width:72%"></i></div><small>Learning through practical projects</small></article>
+        <article class="skill-card"><div class="skill-icon">C++</div><h3>Programming</h3><p>C++ · Problem-solving</p><div class="skill-track"><i style="width:58%"></i></div><small>Building programming fundamentals</small></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Developer Tools</h3><p>VS Code · Git · GitHub</p><div class="skill-track"><i style="width:55%"></i></div><small>Practising development workflows</small></article>
+        <article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud Computing</h3><p>AWS · Amazon S3</p><div class="skill-track"><i style="width:42%"></i></div><small>Exploring cloud hosting</small></article>
+      </div>
+      <p class="skill-note">Skill bars are illustrative self-assessments, not test scores. Update them to reflect your current level.</p>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="section-label">03 / MY JOURNEY</div>
+      <div class="section-heading"><h2>Education & <span>milestones.</span></h2><p>The learning experiences shaping my technical journey.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-dot"></div><div class="timeline-date">CURRENT</div><div class="timeline-content"><span class="timeline-type">UNDERGRADUATE</span><h3>B.Tech — Computer Science and Engineering</h3><p>KIET Deemed to be University</p><small>Developing foundations in computer science, programming and engineering.</small></div></article>
+        <article class="timeline-item"><div class="timeline-dot"></div><div class="timeline-date">2026</div><div class="timeline-content"><span class="timeline-type">HACKATHON</span><h3>InnoTech 2026 — Second Spot</h3><p>Team Focus Foundry</p><small>Collaborated on a project and presented the solution at the institute-level final.</small></div></article>
+        <article class="timeline-item"><div class="timeline-dot"></div><div class="timeline-date">ONGOING</div><div class="timeline-content"><span class="timeline-type">SKILL DEVELOPMENT</span><h3>Programming & Technology Learning</h3><p>Self-learning and academic practice</p><small>Strengthening coding, web development and problem-solving skills.</small></div></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-label">04 / THINGS I'VE BUILT</div>
+      <div class="section-heading"><h2>Featured <span>projects.</span></h2><p>A selection of learning projects and practical experiments.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-visual visual-one"><span class="visual-label">01 / WEB PROJECT</span><div class="mini-browser"><div class="browser-bar">● ● ● <span>student-portal</span></div><div class="browser-content"><b>Welcome back.</b><i></i><i></i><i></i><div class="browser-button"></div></div></div></div><div class="project-info"><div class="project-meta">HTML · CSS · JAVASCRIPT</div><h3>Student Portal</h3><p>A responsive student-facing interface created to practise website structure, styling and interactive elements.</p><a href="#contact" class="project-link">Ask me about this project ↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-two"><span class="visual-label">02 / BROWSER TOOL</span><div class="extension-symbol">F<span>+</span></div></div><div class="project-info"><div class="project-meta">JAVASCRIPT · BROWSER APIs</div><h3>Friction Layer</h3><p>A browser-extension project developed with Team Focus Foundry for the InnoTech 2026 hackathon.</p><a href="#contact" class="project-link">Ask me about this project ↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-three"><span class="visual-label">03 / CLOUD HOSTING</span><div class="cloud-symbol">☁</div><div class="cloud-lines"><i></i><i></i><i></i></div></div><div class="project-info"><div class="project-meta">HTML · CSS · AWS S3</div><h3>Department Website</h3><p>A department information website designed to practise responsive design and static website hosting.</p><a href="#contact" class="project-link">Ask me about this project ↗</a></div></article>
+      </div>
+      <p class="project-note">Project descriptions are portfolio examples. Add working repository/demo links when available.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-copy">
+        <div class="section-label light-label">05 / SAY HELLO</div>
+        <h2>Let's build<br><span>something useful.</span></h2>
+        <p>Have a project idea, collaboration opportunity or a question? Send me a message.</p>
+        <div class="contact-method"><span>✉</span><div><small>EMAIL</small><strong>your.email@example.com</strong></div></div>
+        <div class="contact-method"><span>⌘</span><div><small>GITHUB</small><strong>github.com/your-username</strong></div></div>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <h3>Send a message</h3>
+        <p>All fields are required.</p>
+        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required minlength="2">
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message (at least 10 characters)" required minlength="10"></textarea>
+        <button class="btn btn-primary submit-btn" type="submit">Validate message <span>↗</span></button>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        <small class="form-note">Demo form: validates in your browser; it does not send or store messages.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#home">RT<span>.</span></a>
+    <p>Learning every day. Building one step at a time.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> Rishabh Tripathi · Personal portfolio project</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+  <button class="back-top" id="backToTop" aria-label="Back to top">↑</button>
+</body>
+</html>
