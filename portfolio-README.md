@@ -1,29 +1,112 @@
-# Personal Portfolio Website
+🚀 Project Overview
 
-A responsive personal portfolio website made with HTML, CSS and JavaScript.
+This portfolio website is designed to provide a professional online presence. It includes different sections that allow visitors to learn more about me and explore my work.
 
-## Project files
-- `index.html` — portfolio sections and content
-- `css/style.css` — responsive design and styling
-- `js/script.js` — mobile navigation, active section navigation, contact form validation and back-to-top button
+✨ Features
 
-## Run locally
-1. Extract the project ZIP.
-2. Open this folder in VS Code.
-3. Open `index.html` with the Live Server extension, or open the file directly in a browser.
-4. Keep the `css` and `js` folders in their current locations.
+Responsive Design: Works across desktop, tablet, and mobile devices.
 
-## Personalize before submission
-Update your name, education, skills, projects, email, GitHub username and LinkedIn URL. Verify all achievements and project descriptions before publishing. Skill bars are illustrative and should reflect your own current self-assessment.
+Navigation Bar: Easy navigation between different website sections.
 
-## Contact form limitation
-The form currently performs client-side validation only. It does not send or store messages. A working message-delivery feature needs a backend or a trusted form service.
+About Me Section: Introduction and personal information.
 
-## Deploy to Amazon S3
-1. Create an S3 bucket with a unique name.
-2. Upload `index.html`, `css/style.css` and `js/script.js`, preserving folder structure.
-3. Enable static website hosting and set `index.html` as the index document.
-4. Configure access according to your assignment requirements. For a production site, prefer a private S3 bucket behind CloudFront.
-5. Open the static website endpoint shown in S3 properties.
+Skills Section: Displays technical skills and areas of interest.
 
-S3 website endpoints use HTTP. Use CloudFront for HTTPS.
+Projects Section: Showcases academic and personal projects.
+
+Contact Form: Allows visitors to submit messages.
+
+JavaScript Interactivity: Provides dynamic functionality and form validation.
+
+Mobile Navigation: Hamburger menu for smaller screens.
+
+Modern UI: Clean layout with an attractive design.
+
+🛠️ Technologies Used
+
+Technology
+
+Purpose
+
+HTML5
+
+Website structure
+
+CSS3
+
+Styling, layout and responsiveness
+
+JavaScript
+
+Interactivity and functionality
+
+Git
+
+Version control
+
+GitHub
+
+Source code hosting
+
+📁 Project Structure
+
+Portfolio-Website/
+│
+├── index.html       # Main HTML webpage
+├── style.css        # CSS styling file
+├── scripts.js       # JavaScript functionality
+└── README.md        # Project documentation
+
+⚙️ How to Run the Project
+
+Follow these steps to run the portfolio website locally:
+
+Clone this repository:
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+Open the downloaded project folder.
+
+Open the index.html file in your web browser.
+
+Alternatively, open the project in Visual Studio Code and run it using the Live Server extension.
+
+🌍 Deployment
+
+The website can be hosted using GitHub Pages or AWS S3 Static Website Hosting.
+
+Deployment allows users to access the portfolio through a public URL without downloading the project files.
+
+🎯 Project Objectives
+
+To develop a professional personal portfolio website.
+
+To apply HTML, CSS, and JavaScript concepts practically.
+
+To understand responsive web design.
+
+To implement interactive elements and form validation.
+
+To learn Git and GitHub for project version control.
+
+To understand website hosting and deployment.
+
+🔮 Future Enhancements
+
+Backend integration for storing contact form submissions.
+
+Database connectivity.
+
+Email notifications for contact form messages.
+
+Additional projects and technical achievements.
+
+Improved animations and user experience.
+
+👨‍🎓 Developer
+
+Rishabh Tripathi
+
+Course: B.Tech – Computer Science and Engineering
+
+Institution: KIET Deemed to be University
